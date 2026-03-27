@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield AI — Incident & Safety Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- SCANLINE OVERLAY -->
+  <div class="scanlines"></div>
+  <!-- GRID BG -->
+  <div class="grid-bg"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">CYBER<span class="accent">SHIELD</span></span>
+        <span class="logo-tag">AI</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#demo" class="nav-cta">Live Demo</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-noise"></div>
+
+    <!-- Animated threat map circles -->
+    <div class="threat-rings">
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="ring r3"></div>
+      <div class="ring r4"></div>
+    </div>
+
+    <!-- Floating data nodes -->
+    <div class="data-nodes">
+      <div class="dnode" style="top:18%;left:8%"><span class="dnode-label">THREAT DETECTED</span><span class="dnode-val red">CRITICAL</span></div>
+      <div class="dnode" style="top:25%;right:6%"><span class="dnode-label">AI SCAN</span><span class="dnode-val green">ACTIVE</span></div>
+      <div class="dnode" style="bottom:28%;left:5%"><span class="dnode-label">INCIDENTS</span><span class="dnode-val amber">142</span></div>
+      <div class="dnode" style="bottom:22%;right:8%"><span class="dnode-label">RESPONSE TIME</span><span class="dnode-val green">0.3s</span></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge"><span class="badge-dot"></span> HACKATHON 2025 — AI FOR CYBER SAFETY</div>
+      <h1 class="hero-title">
+        <span class="title-line">AI-POWERED</span>
+        <span class="title-line accent-text">CYBER INCIDENT</span>
+        <span class="title-line">SAFETY PORTAL</span>
+      </h1>
+      <p class="hero-sub">
+        Real-time threat detection, intelligent incident reporting, and AI-driven response coordination — protecting digital infrastructure at machine speed.
+      </p>
+      <div class="hero-actions">
+        <a href="#demo" class="btn btn-primary">Launch Demo <span class="btn-arrow">→</span></a>
+        <a href="#about" class="btn btn-ghost">Explore Portal</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hstat-num" data-target="99.9">0</span><span class="hstat-unit">%</span><span class="hstat-label">Uptime</span></div>
+        <div class="hstat-divider"></div>
+        <div class="hstat"><span class="hstat-num" data-target="2400">0</span><span class="hstat-unit">+</span><span class="hstat-label">Threats Blocked</span></div>
+        <div class="hstat-divider"></div>
+        <div class="hstat"><span class="hstat-num" data-target="300">0</span><span class="hstat-unit">ms</span><span class="hstat-label">Avg Response</span></div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">SCROLL TO EXPLORE <span class="scroll-arrow">↓</span></div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-label">// ABOUT THE PROJECT</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Intelligent Cyber Defense for the AI Era</h2>
+          <p>CyberShield AI is a next-generation incident management portal built for hackathon 2025. It combines large language models, real-time threat intelligence, and automated workflows to dramatically reduce Mean Time to Detect (MTTD) and Mean Time to Respond (MTTR).</p>
+          <p>Designed for SOC analysts, IT administrators, and security teams, our portal transforms chaotic incident data into actionable intelligence — instantly.</p>
+          <div class="about-tags">
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Real-time Analysis</span>
+            <span class="tag">NLP Triage</span>
+            <span class="tag">SOAR Integration</span>
+            <span class="tag">Zero-Trust</span>
+            <span class="tag">MITRE ATT&CK</span>
+          </div>
+        </div>
+        <div class="about-terminal">
+          <div class="terminal-header">
+            <span class="t-dot red"></span>
+            <span class="t-dot amber"></span>
+            <span class="t-dot green"></span>
+            <span class="t-title">cybershield-ai — threat_monitor.sh</span>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">./start_monitor.sh --ai-mode</span></div>
+            <div class="t-line t-out">[<span class="green">OK</span>] AI Engine initialized</div>
+            <div class="t-line t-out">[<span class="green">OK</span>] Threat feed connected</div>
+            <div class="t-line t-out">[<span class="amber">~~</span>] Scanning 1,247 endpoints...</div>
+            <div class="t-line t-out" id="t-dynamic">[<span class="red">!!</span>] Anomaly detected: 192.168.1.45</div>
+            <div class="t-line t-out">[<span class="green">AI</span>] Classification: Brute Force (98.7%)</div>
+            <div class="t-line t-out">[<span class="green">AI</span>] Auto-blocking IP... <span class="green">Done</span></div>
+            <div class="t-line t-out">[<span class="green">OK</span>] Incident #INC-2847 created</div>
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cursor">_</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURES ===================== -->
+  <section class="section section-dark" id="features">
+    <div class="container">
+      <div class="section-label">// CORE CAPABILITIES</div>
+      <h2 class="section-title centered">What CyberShield AI Does</h2>
+      <p class="section-sub centered">Six AI-powered modules working in concert to protect, detect, and respond.</p>
+
+      <div class="features-grid">
+
+        <div class="feat-card" data-delay="0">
+          <div class="feat-icon">🛡️</div>
+          <div class="feat-glow"></div>
+          <h3>AI Threat Detection</h3>
+          <p>LLM-powered analysis of logs, network traffic, and behavioral patterns detects zero-day exploits and novel attack vectors in under 300ms.</p>
+          <div class="feat-tag">DETECTION</div>
+        </div>
+
+        <div class="feat-card" data-delay="100">
+          <div class="feat-icon">📋</div>
+          <div class="feat-glow"></div>
+          <h3>Smart Incident Reporting</h3>
+          <p>Upload evidence, logs, and screenshots. AI auto-classifies severity, maps to MITRE ATT&CK framework, and populates incident records instantly.</p>
+          <div class="feat-tag">REPORTING</div>
+        </div>
+
+        <div class="feat-card" data-delay="200">
+          <div class="feat-icon">⚡</div>
+          <div class="feat-glow"></div>
+          <h3>Automated Response</h3>
+          <p>Pre-approved playbooks execute automatically based on AI recommendations — isolating hosts, revoking credentials, and notifying stakeholders in seconds.</p>
+          <div class="feat-tag">RESPONSE</div>
+        </div>
+
+        <div class="feat-card" data-delay="300">
+          <div class="feat-icon">📊</div>
+          <div class="feat-glow"></div>
+          <h3>Real-time Dashboard</h3>
+          <p>Live threat map, incident queue, MTTD/MTTR metrics, and AI-generated executive summaries — all in one unified command center.</p>
+          <div class="feat-tag">VISIBILITY</div>
+        </div>
+
+        <div class="feat-card" data-delay="400">
+          <div class="feat-icon">🤖</div>
+          <div class="feat-glow"></div>
+          <h3>AI Analyst Assistant</h3>
+          <p>Ask natural language questions about any incident. "Show me all lateral movement from this IP in the last 48 hours" — get instant, correlated answers.</p>
+          <div class="feat-tag">INTELLIGENCE</div>
+        </div>
+
+        <div class="feat-card" data-delay="500">
+          <div class="feat-icon">🔒</div>
+          <div class="feat-glow"></div>
+          <h3>Compliance & Audit</h3>
+          <p>Automated evidence collection, chain-of-custody logging, and one-click compliance reports for ISO 27001, SOC 2, GDPR, and NIST frameworks.</p>
+          <div class="feat-tag">COMPLIANCE</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-label">// ARCHITECTURE</div>
+      <h2 class="section-title centered">How It Works</h2>
+      <p class="section-sub centered">From raw alert to resolved incident — fully AI-orchestrated.</p>
+
+      <div class="pipeline">
+        <div class="pipe-step">
+          <div class="pipe-num">01</div>
+          <div class="pipe-icon">📡</div>
+          <h4>Data Ingestion</h4>
+          <p>SIEM logs, network packets, endpoint telemetry, and threat feeds stream into the platform via API or file upload.</p>
+        </div>
+        <div class="pipe-connector"><div class="pipe-line"></div></div>
+
+        <div class="pipe-step">
+          <div class="pipe-num">02</div>
+          <div class="pipe-icon">🧠</div>
+          <h4>AI Analysis</h4>
+          <p>Multi-model AI pipeline runs anomaly detection, NLP classification, and MITRE mapping simultaneously.</p>
+        </div>
+        <div class="pipe-connector"><div class="pipe-line"></div></div>
+
+        <div class="pipe-step">
+          <div class="pipe-num">03</div>
+          <div class="pipe-icon">🚨</div>
+          <h4>Alert Triage</h4>
+          <p>Incidents are scored, deduplicated, and ranked by severity. SOC analysts see only what matters most.</p>
+        </div>
+        <div class="pipe-connector"><div class="pipe-line"></div></div>
+
+        <div class="pipe-step">
+          <div class="pipe-num">04</div>
+          <div class="pipe-icon">⚙️</div>
+          <h4>Response & Remediation</h4>
+          <p>Automated playbooks execute or recommend actions. Full audit trail maintained for every decision.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEMO / UPLOAD ===================== -->
+  <section class="section section-dark" id="demo">
+    <div class="container">
+      <div class="section-label">// LIVE DEMO</div>
+      <h2 class="section-title centered">Try the Incident Upload</h2>
+      <p class="section-sub centered">Upload a log file or paste raw text — our AI will classify the threat in seconds.</p>
+
+      <div class="demo-wrapper">
+        <div class="demo-upload" id="demo-upload">
+          <div class="upload-icon">⬆</div>
+          <div class="upload-text">Drag & drop your log file here</div>
+          <div class="upload-sub">Supports: .log, .txt, .csv, .json, .pcap</div>
+          <label class="btn btn-primary upload-btn">
+            Browse Files
+            <input type="file" id="file-input" accept=".log,.txt,.csv,.json" hidden />
+          </label>
+          <div class="upload-divider">— or —</div>
+          <textarea class="upload-textarea" id="log-input" placeholder="Paste raw log data here...&#10;&#10;Example:&#10;2025-03-27 14:23:11 WARN  Failed login attempt from 203.0.113.42 (5 times in 60s)&#10;2025-03-27 14:23:45 CRIT  Privilege escalation detected: user=john, proc=sudo&#10;2025-03-27 14:24:02 ALERT Lateral movement: SMB scan 192.168.1.0/24"></textarea>
+          <button class="btn btn-primary" id="analyze-btn" onclick="analyzeLog()">Analyze with AI →</button>
+        </div>
+
+        <div class="demo-result" id="demo-result" style="display:none">
+          <div class="result-header">
+            <span class="result-icon">🛡</span>
+            <span class="result-title">AI Analysis Complete</span>
+            <span class="result-badge" id="result-severity">CRITICAL</span>
+          </div>
+          <div class="result-body">
+            <div class="result-row"><span class="result-label">Incident ID</span><span class="result-val" id="res-id">#INC-0000</span></div>
+            <div class="result-row"><span class="result-label">Threat Class</span><span class="result-val accent" id="res-class">—</span></div>
+            <div class="result-row"><span class="result-label">MITRE Tactic</span><span class="result-val" id="res-mitre">—</span></div>
+            <div class="result-row"><span class="result-label">Confidence</span><span class="result-val green" id="res-conf">—</span></div>
+            <div class="result-row"><span class="result-label">Recommended Action</span><span class="result-val" id="res-action">—</span></div>
+          </div>
+          <div class="result-summary" id="res-summary"></div>
+          <button class="btn btn-ghost" onclick="resetDemo()">Analyze Another →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TEAM ===================== -->
+  <section class="section" id="team">
+    <div class="container">
+      <div class="section-label">// THE TEAM</div>
+      <h2 class="section-title centered">Built By</h2>
+      <p class="section-sub centered">Passionate engineers and security researchers competing at Hackathon 2025.</p>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar">A</div>
+          <div class="team-name">Alex Chen</div>
+          <div class="team-role">AI / ML Engineer</div>
+          <div class="team-skills"><span>PyTorch</span><span>LangChain</span><span>NLP</span></div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">S</div>
+          <div class="team-name">Sara Patel</div>
+          <div class="team-role">Cyber Security Lead</div>
+          <div class="team-skills"><span>SIEM</span><span>MITRE</span><span>Forensics</span></div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">R</div>
+          <div class="team-name">Raj Kumar</div>
+          <div class="team-role">Full-stack Developer</div>
+          <div class="team-skills"><span>React</span><span>FastAPI</span><span>Docker</span></div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">M</div>
+          <div class="team-name">Maya Lee</div>
+          <div class="team-role">UX & Visualization</div>
+          <div class="team-skills"><span>D3.js</span><span>Figma</span><span>WebGL</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-icon">⬡</span>
+          <span class="logo-text">CYBER<span class="accent">SHIELD</span> <span class="logo-tag">AI</span></span>
+        </div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#features">Features</a>
+          <a href="#demo">Demo</a>
+          <a href="https://github.com/" target="_blank">GitHub ↗</a>
+        </div>
+        <div class="footer-copy">
+          Built for Hackathon 2025 · MIT License · <span class="accent">CyberShield AI Team</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
